@@ -1,0 +1,30 @@
+{
+  "name": "lmbs-core",
+  "version": "1.0.0",
+  "description": "A real-time 2D Linear Motion Battle System core simulation engine.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "lmbs",
+    "linear-motion-battle-system",
+    "rpgmaker",
+    "rpg",
+    "battle-system",
+    "physics-engine",
+    "game-development"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^6.0.3"
+  }
+}

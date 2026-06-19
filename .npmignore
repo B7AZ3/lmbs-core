@@ -1,0 +1,6 @@
+# .npmignore
+src/
+index.ts
+tsconfig.json
+.git/
+node_modules/
