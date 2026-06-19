@@ -21,6 +21,8 @@ lmbs-core/
 npm i lmbs-core
 ```
 
+[Source Code Repo](https://github.com/B7AZ3/lmbs-core)
+
 ## Usage
 
 Initialize the Core Engine
